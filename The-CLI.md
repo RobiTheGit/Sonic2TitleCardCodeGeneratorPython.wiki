@@ -2,9 +2,9 @@ So, lets say you don't want to use the GUI version for any reason, there is a CL
 
 # How To Use
 
-Unlike the GUI, there are no popup errors, but there are two ways to run this, with arguments on the command line, or typing in the level name after you start the program, this can be done by setting the variable `argv` to `True`, but it is limited to only one word. 
+Unlike the GUI, there are no popup errors, but there are two ways to run this, with arguments on the command line, or typing in the level name after you start the program, this can be done by setting the variable `argv` to `True`. 
 
-With argvs: `python3 s2tcg.py EMERALD` or `python s2tcg.py EMERALD` depending on your system.
+With argvs: `python3 s2tcg.py EMERALD` or `python s2tcg.py EMERALD` depending on your system. The level name can also be formatted as `"EMERALD HILL"` if you want more than one word.
 
 But after you run it without arguments, you'll see this. 
 
