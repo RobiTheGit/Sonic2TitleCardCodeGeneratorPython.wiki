@@ -7,12 +7,12 @@ Ones you can change:
 `debug`
 `argv`
 
-## `debug` autoset `False`
+## `debug` defualt `False`
 In the GUI there is a tickbox for it called "See Debug Info", turn on that tick and you will see the debug info
 
 For the CLI though, it is slightly more difficult since you have to open the code and on the line that'd say `debug = False` change it to `debug = True` 
 
-## `argv` **_(CLI Exclusive)_** autoset `False`
+## `argv` **_(CLI Exclusive)_** defualt `False`
 This flag lets you use arguments to set the title-card name instead of typing it in manually after you run the program.
 
  For the sake of keeping this simple though, I am going to quote my own writing in the CLI page here.
