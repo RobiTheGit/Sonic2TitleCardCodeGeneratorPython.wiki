@@ -21,21 +21,3 @@ it gives you all the stuff, unlike the GUI which for the titlecard letters, you 
 Like The GUI version, there is a debug, in the code, set `debug` to `True`, it gives you the same stuff as in the GUI though.
 
 ![Screenshot from 2023-01-22 06-25-39](https://user-images.githubusercontent.com/94720060/213918575-2d38da30-b83f-4b24-85a3-354f0db959f3.png)
-
-# Errors
-
-![Screenshot from 2023-01-22 06-34-40](https://user-images.githubusercontent.com/94720060/213918649-6ddc46db-1131-4ac1-a8d7-66eb412d3758.png)
-
-You will get this error when you have too many unique characters on your titlecard, try making a name with less unique characters.
-
-![Screenshot from 2023-01-22 06-34-48](https://user-images.githubusercontent.com/94720060/213918651-3a8aa692-e2ce-45ce-84db-03fb08a42c87.png)
-
-You will get this error when you have over 16 or `0x10` letters in your titlecard, try to make a shorter level name.
-
-![Screenshot from 2023-01-22 06-34-56](https://user-images.githubusercontent.com/94720060/213918655-bc49aad7-bffd-42d1-b993-4a9ef8cc34bb.png)
-
-The titlecard mappings have a position too far to handle, try making a shorter level name, this can ocur even without hitting the `0x10` character limit.
-
-![Screenshot from 2023-01-22 06-35-05](https://user-images.githubusercontent.com/94720060/213918657-ea1096d3-fa16-4580-900b-60e11739d136.png)
-
-No Valid Characters are there to generate into a titlecard.
