@@ -51,24 +51,3 @@ After typing in a Level name and pressing the generate button, you will get the 
 Even having debug makes some special results.
 
 ![OutputwDebug](https://user-images.githubusercontent.com/94720060/213896747-30c9afd7-12ad-4a65-8f8d-5f34ed2ea572.png)
-
-# Errors:
-
-![IndexesError](https://user-images.githubusercontent.com/94720060/213896339-3a0f1f19-7281-4fde-90d3-4ef0875646e1.png) 
-
-You will get this error when you have too many unique characters on your titlecard, try making a name with less unique characters.
-
-
-![MaxChars](https://user-images.githubusercontent.com/94720060/213896369-b462c408-97e2-4eaa-a5cb-4b58f70f2350.png)
-
-You will get this error when you have over 16 or `0x10` letters in your titlecard, try to make a shorter level name.
-
-
-![PositionOutOfBounds](https://user-images.githubusercontent.com/94720060/213896386-c739df79-8699-4c44-92f2-d730d88d31cf.png)
-
-The titlecard mappings have a position too far to handle, try making a shorter level name, this can ocur even without hitting the `0x10` character limit.
-
-
-![NoTitleCardToGenerate](https://user-images.githubusercontent.com/94720060/213896401-ad548596-9156-4426-a563-b88573518648.png)
-
-No Valid Characters are there to generate into a titlecard.
