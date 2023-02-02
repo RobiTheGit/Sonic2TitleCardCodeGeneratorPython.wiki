@@ -1,0 +1,1 @@
+The official S2TCG.py Wiki
