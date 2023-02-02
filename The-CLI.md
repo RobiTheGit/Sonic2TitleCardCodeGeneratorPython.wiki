@@ -6,7 +6,7 @@ Unlike the GUI, there are no popup errors, but there are two ways to run this, w
 
 With argvs: `python3 s2tcg.py EMERALD` or `python s2tcg.py EMERALD` depending on your system. The level name can also be formatted as `"EMERALD HILL"` if you want more than one word.
 
-But after you run it without arguments, you'll see this. 
+But after you run it without arguments or you don't type in any arugments with `argv` set to `True`, you'll see this. 
 
 ![Screenshot from 2023-01-22 06-21-41](https://user-images.githubusercontent.com/94720060/213918368-98a91b96-2859-4219-8f08-e55199894c1c.png)
 
