@@ -1,3 +1,5 @@
+**As of February 3 2023, file exporting is now available in the GUI**
+
 # Main GUI:
 
 Main GUI when you start up the app
@@ -51,3 +53,9 @@ After typing in a Level name and pressing the generate button, you will get the 
 Even having debug makes some special results.
 
 ![OutputwDebug](https://user-images.githubusercontent.com/94720060/213896747-30c9afd7-12ad-4a65-8f8d-5f34ed2ea572.png)
+
+## Export Titlecard
+
+![Screenshot from 2023-02-03 11-49-34](https://user-images.githubusercontent.com/94720060/216684082-be9a2d18-3728-4810-b909-7de8ff62dc6b.png)
+
+On February 3 2023, the feature to export your titlecards in the GUI version has been added, to do it, when you have a titlecard made, press the Export Titlecard button and in a file which, in all caps, will say `LEVELNAME.txt` where LEVELNAME is whatever zone name you decided to use.
