@@ -16,4 +16,6 @@ Extra Variables are set the same way as in the CLI though `argv` can't be turned
 
 This program is different from the rest in the fact that t outputs the results into a file and appends it in to the end so you don't have to delete the file each time, and it won't overwrite the file each time you make a new titlecard
 
+It will output the titlecard code if `debug` is set to `True`
+
 the file in mention is `Titlecard.txt`
