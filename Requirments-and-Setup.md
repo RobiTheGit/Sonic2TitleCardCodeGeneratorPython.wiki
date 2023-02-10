@@ -20,7 +20,7 @@ Before I tell you how to start the program, let me define which scripts run what
 In your command line, in the directory that the script is in, run either 
 
 
-`python3 s2tcg.py` or `python3 s2tcgGUI.py` for MacOs and Linux
+`python3 s2tcg.py` or `python3 s2tcgGUI.py` or you can make it executable via `chmod +x s2tcgGUI.py` for Linux (should mostly work for MacOS)
 
 or 
 
