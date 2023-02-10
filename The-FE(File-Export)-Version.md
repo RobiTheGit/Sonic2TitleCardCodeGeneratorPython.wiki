@@ -6,7 +6,9 @@ This is a version of Sonic 2 Titlecard Generator in python:
 
 # How To Use
 
-`python3 s2tcg.py EMERALD` or `python s2tcg.py EMERALD` depending on your system. The level name can also be formatted as `"EMERALD HILL"` if you want more than one word.
+`python3 s2tcgFE.py EMERALD` or `python s2tcgFE.py EMERALD` depending on your system. The level name can also be formatted as `"EMERALD HILL"` if you want more than one word.
+
+This does work still when made exceutable since you can use `./s2tcgFE.py "EMERALD HILL"`
 
 It is not limited to the words EMERALD and HILL and is not case sensitive
 
