@@ -59,3 +59,10 @@ Even having debug makes some special results.
 ![Screenshot from 2023-02-03 11-49-34](https://user-images.githubusercontent.com/94720060/216684082-be9a2d18-3728-4810-b909-7de8ff62dc6b.png)
 
 On February 3 2023, the feature to export your titlecards in the GUI version has been added, to do it, when you have a titlecard made, press the Export Titlecard button and in a file which, in all caps, will say `LEVELNAME.txt` where LEVELNAME is whatever zone name you decided to use.
+## Copy To Clipboard
+
+![Screenshot from 2023-04-01 16-57-08](https://user-images.githubusercontent.com/94720060/229319838-4543ae76-3d38-40d1-9837-0a475887a0c2.png)
+
+On March 30 2023, the feature to copy the title card to the clipboard was added
+
+ 
