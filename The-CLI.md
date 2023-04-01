@@ -4,15 +4,17 @@ So, lets say you don't want to use the GUI version for any reason, there is a CL
 
 Unlike the GUI, there are no popup errors, but there are two ways to run this, with arguments on the command line, or typing in the level name after you start the program, this can be done by setting the variable `argv` to `True`. 
 
-With argvs: `python3 s2tcg.py EMERALD` or `python s2tcg.py EMERALD` depending on your system. The level name can also be formatted as `"EMERALD HILL"` if you want more than one word.
+With argvs: `python3 s2tcgCLI.py EMERALD` or `python s2tcgCLI.py EMERALD` depending on your system. The level name can also be formatted as `"EMERALD HILL"` if you want more than one word.
 
-You can do this when you make the script exceutrable via `./s2tcg.py "EMERALD HILL"`
+You can do this when you make the script exceutrable via `./s2tcgCLI.py "EMERALD HILL"`
 
 But after you run it without arguments or you don't type in any arugments with `argv` set to `True`, you'll see this. 
 
 ![Screenshot from 2023-01-22 06-21-41](https://user-images.githubusercontent.com/94720060/213918368-98a91b96-2859-4219-8f08-e55199894c1c.png)
 
-You just type in your level name, and it is not exclusive to one word.
+It'll ask if you want to export you title card
+
+Then, you just type in your level name, and it is not exclusive to one word.
 
 Then right after you press enter, it'll generate the title card.
 
