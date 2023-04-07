@@ -16,6 +16,6 @@ For the CLI though, it is slightly more difficult since you have to open the cod
 This flag lets you use arguments to set the title-card name instead of typing it in manually after you run the program.
 
  For the sake of keeping this simple though, I am going to quote my own writing in the CLI page here.
-> With argvs: `python3 s2tcg.py EMERALD` or `python s2tcg.py EMERALD` depending on your system. The level name can also be formatted as `"EMERALD HILL"` if you want more than one word.
+> With argvs: `python3 s2tcgCLI.py EMERALD` or `python s2tcgCLI.py EMERALD` depending on your system. The level name can also be formatted as `"EMERALD HILL"` if you want more than one word.
 
 The quotes will delete themselves, but you'll still get the proper title card code.
