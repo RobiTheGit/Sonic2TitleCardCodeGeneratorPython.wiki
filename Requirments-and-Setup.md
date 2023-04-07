@@ -11,7 +11,7 @@
 
 Before I tell you how to start the program, let me define which scripts run what.
 
-`s2tcg.py` CLI version  
+`s2tcgCLI.py` CLI version  
 ![Screenshot from 2023-01-22 06-23-03](https://user-images.githubusercontent.com/94720060/216194288-fba859cf-9e91-4530-962b-69eecc8c1fd8.png) 
 
 `s2tcgGUI.py` GUI version  
@@ -20,11 +20,11 @@ Before I tell you how to start the program, let me define which scripts run what
 In your command line, in the directory that the script is in, run either 
 
 
-`python3 s2tcg.py` or `python3 s2tcgGUI.py` or you can make it executable via `chmod +x s2tcgGUI.py` for Linux (should mostly work for MacOS)
+`python3 s2tcgCLI.py` or `python3 s2tcgGUI.py` or you can make it executable via `chmod +x s2tcgGUI.py` for Linux (should mostly work for MacOS)
 
 or 
 
-`python s2tcg.py` or `python s2tcgGUI.py` for Windows
+`python s2tcgCLI.py` or `python s2tcgGUI.py` for Windows
 
 **This content can also be done in batch or shell scripts**
 
