@@ -65,4 +65,6 @@ On February 3 2023, the feature to export your titlecards in the GUI version has
 
 On March 30 2023, the feature to copy the title card to the clipboard was added
 
+This feature is fairly self explanatory, but what it does is copies the output from the text box to the clipboard so you can paste it in a sonic 2 disassembly.
+
  
