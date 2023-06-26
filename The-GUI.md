@@ -67,4 +67,6 @@ On March 30 2023, the feature to copy the title card to the clipboard was added
 
 This feature is fairly self explanatory, but what it does is copies the output from the text box to the clipboard so you can paste it in a sonic 2 disassembly.
 
- 
+![image](https://github.com/RobiTheGit/Sonic2TitleCardCodeGeneratorPython/assets/94720060/164a0f74-5cac-4ebe-844e-f0799e8d013b)
+
+This opens Locations.txt into a popup window to show what label equals what zone
