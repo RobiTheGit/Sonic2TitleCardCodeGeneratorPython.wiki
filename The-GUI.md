@@ -50,6 +50,8 @@ After typing in a Level name and pressing the generate button, you will get the 
 
 ![Output](https://user-images.githubusercontent.com/94720060/213896740-8c96058e-df98-4c25-9f3a-c0bb13dfa195.png)
 
+**NOTE, as of Jul 2 2023, you now have TC_{ZONE}**
+
 Even having debug makes some special results.
 
 ![OutputwDebug](https://user-images.githubusercontent.com/94720060/213896747-30c9afd7-12ad-4a65-8f8d-5f34ed2ea572.png)
@@ -70,3 +72,7 @@ This feature is fairly self explanatory, but what it does is copies the output f
 ![image](https://github.com/RobiTheGit/Sonic2TitleCardCodeGeneratorPython/assets/94720060/164a0f74-5cac-4ebe-844e-f0799e8d013b)
 
 This opens Locations.txt into a popup window to show what label equals what zone
+
+![image](https://github.com/RobiTheGit/Sonic2TitleCardCodeGeneratorPython/assets/94720060/343b682b-daa7-4e0d-a4df-d9b66abb6d33)
+
+As of July 2, 2023, you can now change what zone you are editing the title card of, you still want to use Mappings Locations to get the true location
