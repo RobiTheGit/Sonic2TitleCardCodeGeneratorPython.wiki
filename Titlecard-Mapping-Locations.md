@@ -26,19 +26,20 @@ word_14B24 = Wing Fortress Zone
 
 word_14B86 = Death Egg Zone
 
-The rest are (in order), do not edit them
+The rest, do not edit them
 
-Zone Text
+word_14BC8 = Zone Text
 
-1
+word_14BEA = 1 text
 
-2
+word_14BF4 = 2 text
 
-3
+word_14BFE = 3 text
 
-Sonic The Hedgehog Text on the bottom of the title-card
+word_14C08 = Sonic The Hedgehog text
 
-Red Stripes on title-card
+word_14C32 = Red Stripes on Titlecard
+
 
 # Using Better Labels
 
@@ -238,3 +239,4 @@ TC_RedStripes:	dc.w 7
 	dc.w $3003, $85D4, $82EA, 0
 	dc.w $5003, $85D4, $82EA, 0
 ```
+You'll also need to updated the end of act results mappings since it uses the zone, 1, 2, and 3 text
