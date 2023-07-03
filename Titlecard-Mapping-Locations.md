@@ -240,3 +240,12 @@ TC_RedStripes:	dc.w 7
 	dc.w $5003, $85D4, $82EA, 0
 ```
 You'll also need to updated the end of act results mappings since it uses the zone, 1, 2, and 3 text
+
+so replace all occurrences of the first thing with the second
+
+```
+word_14BC8 = TC_ZONE
+word_14BEA = TC_1
+word_14BF4 = TC_2
+word_14BFE = TC_3
+```
