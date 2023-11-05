@@ -11,4 +11,6 @@ In the GUI there is a tickbox for it called "See Debug Info", turn on that tick 
 
 For the CLI though, it is slightly more difficult since you have to open the code and on the line that'd say `debug = False` change it to `debug = True` 
 
-You mau wonder what has happened to `argv`, it doesn't exist anymore as you can now use it's function, being able to write the title card name in the command line, by default
+You may wonder what has happened to `argv`, it doesn't exist anymore as you can now use it's function, being able to write the title card name in the command line, by default
+
+Note: `debug` is now called `DebugFlag`
